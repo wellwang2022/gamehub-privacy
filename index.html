@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- 发布前请把 support@your-domain.com 替换成真实支持邮箱。 -->
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -33,6 +32,11 @@
     display: inline-block; padding: 4px 10px; border: 1px solid var(--border);
     border-radius: 999px; color: var(--accent); font-size: 13px; letter-spacing: .08em;
   }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+  .brand img {
+    width: 72px; height: 72px; border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  }
   h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.15; margin: 16px 0 8px; }
   .sub { color: var(--muted); margin: 0; font-size: 17px; }
   .meta { color: var(--muted); margin: 10px 0 0; font-size: 14px; }
@@ -65,10 +69,13 @@
 <body>
 <main>
   <header>
-    <span class="badge">MEWLOFT</span>
+    <div class="brand">
+      <img src="app-icon.png" alt="Mewloft app icon" width="72" height="72">
+      <span class="badge">MEWLOFT</span>
+    </div>
     <h1>Privacy Policy</h1>
     <p class="sub">隐私政策 · Mewloft</p>
-    <p class="meta">Last updated / 最后更新：2026-11-12</p>
+    <p class="meta">Last updated / 最后更新：2026-11-23</p>
   </header>
 
   <nav aria-label="Language">
@@ -102,7 +109,7 @@
     <p>我们可能会更新本政策。更新后的版本会发布在本页面，并修改“最后更新”日期。</p>
 
     <h3>8. 联系我们</h3>
-    <p>如有隐私相关问题，请联系：<a href="mailto:support@your-domain.com">support@your-domain.com</a></p>
+    <p>如有隐私相关问题，请联系：<a href="mailto:wellwang_2026@gmail.com">wellwang_2026@gmail.com</a></p>
   </section>
 
   <section id="en" lang="en">
@@ -131,7 +138,7 @@
     <p>We may update this policy. The updated version will be published on this page with a revised "Last updated" date.</p>
 
     <h3>8. Contact</h3>
-    <p>For privacy questions, contact: <a href="mailto:support@your-domain.com">support@your-domain.com</a></p>
+    <p>For privacy questions, contact: <a href="mailto:wellwang_2026@gmail.com">wellwang_2026@gmail.com</a></p>
   </section>
 
   <footer>Mewloft · Privacy Policy</footer>
